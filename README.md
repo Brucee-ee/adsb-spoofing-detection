@@ -109,7 +109,3 @@ python src/train.py               # train and evaluate
 - Kinematic features only — RF signal fingerprinting would add a stronger detection layer
 - Could extend to real-time streaming with OpenSky's WebSocket API
 
----
-
-*Built as part of a cybersecurity/ML portfolio targeting defence sector applications.*
-*Second-year Computer Science student @ Swansea University.*
